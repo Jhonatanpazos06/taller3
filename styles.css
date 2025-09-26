@@ -1,0 +1,16 @@
+/* styles.css */ 
+/* Estilo general del cuerpo */ 
+body { 
+font-family: Arial, sans-serif; 
+background-color: #f0e5e3; 
+margin: 0; 
+padding: 20px; 
+color: #18168a; 
+text-align: center; 
+} 
+/* Título principal */ 
+h1 { 
+color: #1717a1; 
+font-size: 2em; 
+margin-bottom: 15px;
+}
